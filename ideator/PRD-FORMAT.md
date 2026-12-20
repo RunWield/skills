@@ -57,6 +57,20 @@ turns their scenarios into discriminating verification, and includes required PR
 Architecture preserves those outcomes across the epic and identifies which child work must fulfill and update them. None
 should require the user to rewrite unrelated PRDs before a bounded change can proceed.
 
+### Scenario IDs
+
+Projects that do not use scenario IDs can omit them. When a change affects a capability that uses IDs or adopts them,
+assign IDs only to added or changed scenarios. Leave existing IDs and unaffected scenario text as they are.
+
+- Combine a capability prefix and a number, such as `EXPORT-3`. Declare the prefix once on the capability heading:
+  `### Export (ID prefix: EXPORT)`. Start each identified scenario bullet with its bold ID:
+  `- **EXPORT-3** Given ..., when ..., then ...`.
+- Use the highest scenario number in the PRD file plus one. Start at 1 if the file has no IDs. Do not reuse a number
+  known to have been used before.
+- Match the full ID. `EXPORT-3` does not match `XEXPORT-3`, `EXPORT-30`, or `EXPORT-3-1`.
+- In a Gherkin project, the `.feature` files own the scenarios. Link to those files from the PRD without copying the
+  scenarios.
+
 ## Template
 
 ```md
