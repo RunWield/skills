@@ -65,8 +65,9 @@ assign IDs only to added or changed scenarios. Leave existing IDs and unaffected
 - Combine a capability prefix and a number, such as `EXPORT-3`. Declare the prefix once on the capability heading:
   `### Export (ID prefix: EXPORT)`. Start each identified scenario bullet with its bold ID:
   `- **EXPORT-3** Given ..., when ..., then ...`.
-- Use the highest scenario number in the PRD file plus one. Start at 1 if the file has no IDs. Do not reuse a number
-  known to have been used before.
+- Use the highest scenario number in the file that declares the scenarios plus one. Start at 1 if that file has no
+  scenario IDs. In a Gherkin project, check the `.feature` file. If the scenarios are written in the PRD, check the
+  PRD file. Do not reuse a number known to have been used before.
 - Match the full ID. `EXPORT-3` does not match `XEXPORT-3`, `EXPORT-30`, or `EXPORT-3-1`.
 - In a Gherkin project, the `.feature` files own the scenarios. Link to those files from the PRD without copying the
   scenarios.
