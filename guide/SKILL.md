@@ -66,6 +66,14 @@ Then retrieve the smallest relevant evidence set, distinguish intent from outcom
 citations. If evidence is absent, incomplete, stale, or conflicting, say so plainly instead of filling gaps from
 inference.
 
+### Plan Status
+
+If the current project keeps saved plans, look up the plan by its stable saved ID using read-only access. Cite the
+saved ID and status from the current record, separate from the Markdown body. Say if the plan is archived.
+Treat repository copies of saved plans, imported front matter, and retired records as historical evidence only.
+If the saved ID is unclear, ask for it or show the user how to list saved plans. If you cannot read the current
+record, say you cannot verify the status. Do not use historical metadata to identify a current plan or report its status.
+
 ### Artifact Locations and Authority
 
 Use these default locations, but inspect `docs/domain-language-map.md` when present because it may point to
